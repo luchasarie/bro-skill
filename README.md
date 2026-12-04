@@ -118,7 +118,9 @@ bro-skill/
 
 ## Contributing
 
-It's a 30-line prompt file. If you have a genuinely better phrasing, open a PR — keep the facts-verbatim rule sacred.
+PRs are welcome, first-timers especially. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short version of how this works.
+
+Looking for a starting point? Grab a [good first issue](https://github.com/luchasarie/bro-skill/labels/good%20first%20issue). Keep the facts-verbatim rule sacred.
 
 ## License
 

@@ -91,7 +91,7 @@ cd bro-skill && git pull && ./install.sh
 
 > Mano, traduzindo: a gente quer que o cliente compre mais e fique mais tempo. Menos cliente indo embora + cada um gastando mais = mais dinheiro. Era isso que aquela sopa de sigla queria dizer.
 
-**More in [`examples/`](examples/):** [git panic](examples/git-panic.md) (watch the commands survive verbatim), [consultant-speak](examples/consultant-speak.md), [full Kubernetes exchange](examples/kubernetes.md), [full architecture exchange](examples/software-architecture.md).
+**More in [`examples/`](examples/):** [git panic](examples/git-panic.md) (watch the commands survive verbatim), [consultant-speak](examples/consultant-speak.md), [full Kubernetes exchange](examples/kubernetes.md), [full architecture exchange](examples/software-architecture.md), [pasted error](examples/pasted-error.md), [pasted legalese](examples/pasted-legalese.md), [pasted email](examples/pasted-email.md).
 
 ## The rules baked in
 

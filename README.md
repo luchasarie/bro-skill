@@ -91,7 +91,7 @@ cd bro-skill && git pull && ./install.sh
 
 > Mano, traduzindo: a gente quer que o cliente compre mais e fique mais tempo. Menos cliente indo embora + cada um gastando mais = mais dinheiro. Era isso que aquela sopa de sigla queria dizer.
 
-**More in [`examples/`](examples/):** [git panic](examples/git-panic.md) (watch the commands survive verbatim), [consultant-speak](examples/consultant-speak.md), [full Kubernetes exchange](examples/kubernetes.md), [full architecture exchange](examples/software-architecture.md).
+**More in [`examples/`](examples/):** [git panic](examples/git-panic.md) (watch the commands survive verbatim), [consultant-speak](examples/consultant-speak.md), [full Kubernetes exchange](examples/kubernetes.md), [full architecture exchange](examples/software-architecture.md), [Spanish same-language](examples/es.md).
 
 ## The rules baked in
 
@@ -102,7 +102,7 @@ cd bro-skill && git pull && ./install.sh
 | 📏 **Simpler, not shorter** | Clarity over word count — take the space real clarity needs |
 | 📌 **Facts survive verbatim** | Every path, command, filename, number, URL stays *exactly* the same |
 | 🤙 **Light bro flavor** | Casual and direct, not a meme |
-| 🌐 **Same language** | PT-BR in → PT-BR out. English stays English |
+| 🌐 **Same language** | PT-BR, Spanish, and other inputs stay in their language; English stays English |
 | 🧹 **Flatten structure** | Headers and tables become plain sentences |
 
 ## File layout

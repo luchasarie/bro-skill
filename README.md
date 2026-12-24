@@ -65,6 +65,20 @@ cd bro-skill && git pull && ./install.sh
 
 (Or just re-run the one-liner — it's idempotent.)
 
+## Uninstall
+
+```bash
+./install.sh --uninstall
+```
+
+Or without a clone:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/luchasarie/bro-skill/main/install.sh) --uninstall
+```
+
+This removes the `bro/` skill folders and the `bro.md` command wrappers from every supported tool. A file that differs from what the installer writes, because you edited it or it came from another version, is renamed to `.bak` instead, and the script lists what it kept.
+
 ## Examples
 
 **🧱 Software architecture**

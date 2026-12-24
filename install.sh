@@ -69,7 +69,7 @@ remove_file() { # $1 = installed file, stdin = what this installer writes there
   if cmp -s - "$1"; then
     rm -f "$1"
     REMOVED+=("$1")
-  elif [ -e "$1.bak" ]; then
+  elif [ -e "$1.bak" ] || [ -L "$1.bak" ]; then
     KEPT+=("$1 (differs from this version, and $1.bak already exists)")
   else  # edited, or written by another version: keep a copy the agent won't load
     mv "$1" "$1.bak"
